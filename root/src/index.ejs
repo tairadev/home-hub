@@ -32,7 +32,9 @@
   <script type="systemjs-importmap">
     {
       "imports": {
-        "single-spa": "https://cdn.jsdelivr.net/npm/single-spa@5.9.0/lib/system/single-spa.min.js"
+        "single-spa": "https://cdn.jsdelivr.net/npm/single-spa@5.9.0/lib/system/single-spa.min.js",
+        "react": "https://cdn.jsdelivr.net/npm/react@17.0.2/umd/react.production.min.js",
+        "react-dom": "https://cdn.jsdelivr.net/npm/react-dom@17.0.2/umd/react-dom.production.min.js"
       }
     }
   </script>
@@ -45,7 +47,9 @@
   <script type="systemjs-importmap">
     {
       "imports": {
-        "@home-hub/root-config": "//localhost:9000/home-hub-root-config.js"
+        "@home-hub/root-config": "//localhost:9000/home-hub-root-config.js",
+        "@home-hub/react-navbar": "//localhost:8500/home-hub-react-navbar.js",
+        "@home-hub/react-dashboard": "//localhost:8501/home-hub-react-dashboard.js"
       }
     }
   </script>
@@ -66,7 +70,7 @@
   <script src="https://cdn.jsdelivr.net/npm/systemjs@6.8.3/dist/extras/amd.min.js"></script>
   <% } %>
 </head>
-<body>
+<body style="margin: 0;">
   <noscript>
     You need to enable JavaScript to run this app.
   </noscript>
